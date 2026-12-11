@@ -72,7 +72,7 @@ export default class MeshManager {
             return this.skinCache[skinName];
         }
         console.log('load new mesh')
-        const url = `/assets/${skinName}.glb`;
+        const url = `assets/${skinName}.glb`;
         return new Promise((resolve, reject) => {
             this.loader.load(url, (gltf) => {
                 const model = gltf.scene;

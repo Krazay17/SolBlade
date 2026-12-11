@@ -45,7 +45,7 @@ canvas {
 }
 
 #discordHideButton {
-    background-image: url(/assets/DiscordToggle.png);
+    background-image: url(assets/DiscordToggle.png);
     background-size: cover;
     width: 60px;
     height: 50px;

@@ -21,14 +21,14 @@ export default class SoundPlayer {
         this.posSoundPools = new Map();
         this.threeAudioLoader = new THREE.AudioLoader();
 
-        this.loadSfx('hit', '/assets/hit.mp3');
-        this.loadSfx('badHit', '/assets/badHit.mp3');
+        this.loadSfx('hit', 'assets/hit.mp3');
+        this.loadSfx('badHit', 'assets/badHit.mp3');
 
         this.init();
         SoundPlayer.instance = this;
     }
     init() {
-        this.loadMusic('music1', '/assets/Music1.mp3');
+        this.loadMusic('music1', 'assets/Music1.mp3');
         const playMusiconFirstClick = () => {
             document.removeEventListener('mousedown', playMusiconFirstClick);
             this.playMusic(0);
@@ -147,9 +147,9 @@ export default class SoundPlayer {
     }
 
     async loadAllMusic() {
-        this.loadMusic('music2', '/assets/Music2.mp3');
-        this.loadMusic('music3', '/assets/Music3.mp3');
-        this.loadMusic('music4', '/assets/Music4.mp3');
+        this.loadMusic('music2', 'assets/Music2.mp3');
+        this.loadMusic('music3', 'assets/Music3.mp3');
+        this.loadMusic('music4', 'assets/Music4.mp3');
     }
 
     setPosAudio(listener) {
@@ -184,11 +184,11 @@ export default class SoundPlayer {
     }
 
     applyPosSound(name, position) {
-        const url = `/assets/${name}.mp3`;
+        const url = `assets/${name}.mp3`;
         // ensure pool exists
         let pool = this.posSoundPools.get(name);
         if (!pool) {
-            if (url !== `/assets/.mp3`) {
+            if (url !== `assets/.mp3`) {
                 this.loadPosAudio(name, url, 1, (audio) => {
                     // play immediately after load
                     if (position) audio.position.copy(position);

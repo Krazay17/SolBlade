@@ -153,7 +153,7 @@ export default class Scene {
   async spawnLevel(name = 'scene2', callback) {
     if (this.mapLoaded[name]) return;
     return new Promise((resolve, reject) => {
-      this.game.loadingManager.gltfLoader.load(`/assets/${name}.glb`, (gltf) => {
+      this.game.loadingManager.gltfLoader.load(`assets/${name}.glb`, (gltf) => {
         const model = gltf.scene;
         const itemLocations = [];
         const healthLocations = [];
