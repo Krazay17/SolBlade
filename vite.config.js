@@ -4,7 +4,7 @@ import topLevelAwait from "vite-plugin-top-level-await"
 import path from "path";
 
 export default defineConfig({
-	base: './',
+	base: '/SolBlade/',
 	root: '.',               // Project root
 	publicDir: 'public',     // Static files
 	build: {
