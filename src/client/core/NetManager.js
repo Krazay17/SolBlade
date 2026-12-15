@@ -13,7 +13,7 @@ import Scene from "../scenes/Scene";
 // "solbladeserver-production.up.railway.app";
 const serverURL = location.hostname === "localhost"
     ? "localhost:8080"
-    : "srv.solblade.online";
+    : "https://solblade.onrender.com";
 
 const socket = io(serverURL, {
     transports: ["websocket"],
