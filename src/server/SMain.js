@@ -9,7 +9,7 @@ const SERVER_VERSION = 1.14;
 
 const server = http.createServer();
 const PORT = 8080;
-const origin = ["https://solblade.online", "http://localhost:5173"];
+const origin = ["https://krazay17.github.io/SolBlade/", "http://localhost:5173"];
 
 export const io = new Server(server, {
     cors: { origin, methods: ["GET", "POST"] },
